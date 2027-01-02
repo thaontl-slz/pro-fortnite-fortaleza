@@ -148,7 +148,7 @@ Usa el botón de la sección de inicio rápido.
 
 ---
 
-*Fortnite · Actualizado 2026-12-31 · Compartido bajo licencia MIT*
+*Fortnite · Actualizado 2027-01-02 · Compartido bajo licencia MIT*
 
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-02*
